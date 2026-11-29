@@ -147,7 +147,7 @@ function FamilyOfSlush() {
 
             <p className="project-descs padding">
                 <b>PAGE LAYOUT:</b> Early into the project's development phase I structured out the main
-                HTML page of the website (seperated into main sections, divs, etc.) to allow for easier
+                HTML page of the website (separated into main sections, divs, etc.) to allow for easier
                 development with my team members, as well as to emphasize code organization. I added some
                 general logic and functionality of the site (such as clicking the 4 main buttons, and pulling
                 the lever). I also added some finished image elements such as the slushy cup, and the

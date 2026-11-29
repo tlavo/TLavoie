@@ -16,7 +16,7 @@ function About() {
       </p>
       <p className="padding">
         I enjoy full-stack software development, UI & UX design (user-centered design), human-computer
-        interaction (HCI), discussions on AI ethics, etc. I'm also interested in
+        interaction (HCI), embedded systems, discussions on AI ethics, etc. I'm also interested in
         effective communication, cultural anthropology (specifically within
         the digital space), and psychology.
       </p>

@@ -42,7 +42,7 @@ function CasSet() {
       <h2 className="space">Web Stack and Explanation</h2>
       <p className="project-descs padding">
         The application’s architecture is a hybrid of Model-View-Controller (MVC) and Microservices, that
-        utilizes <b>React</b> and <b>Javascript</b> for the Front-End and <b>Python</b>, connected to MongoDB \
+        utilizes <b>React</b> and <b>Javascript</b> for the Front-End and <b>Python</b>, connected to MongoDB
         for the back-end which is all connected using Flask. With seven members in my team, the system
         architecture had to be organized so that multiple members could develop the application at the same
         time. Since MVC’s basic model separates the front and back-end, it naturally helped the team divide
