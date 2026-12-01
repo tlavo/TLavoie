@@ -76,10 +76,21 @@
     color: #a9a9a9;
 }
 
+#result {
+    color: #666;
+}
+
 .submit-section {
+    width: 100%;
+    max-width: 385px;
     display: flex;
-    align-items: center;
-    gap: 10px;
+    flex-direction: row;
+    justify-content: space-between;
+
+    /* display: flex; */
+    /* align-items: center; */
+    /* justify-content: space-between; */
+    /* gap: 10px; */
 }
 
 .contact-left button {
@@ -105,11 +116,6 @@
         0.2vw 0.2vw 0.16vw rgba(0, 0, 0, 0.25),
         0.2vw 0.2vw 0.24vw rgba(0, 0, 0, 0.25),
         0.2vw 0.2vw 0.4vw rgba(0, 0, 0, 0.25);
-}
-
-#result {
-    margin-left: 10px;
-    color: #666;
 }
 
 .contact-right {

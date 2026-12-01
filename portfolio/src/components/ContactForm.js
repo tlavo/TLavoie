@@ -43,7 +43,7 @@ function ContactForm() {
 
             form.reset();
             setTimeout(() => {
-                result.style.display = "none";
+                result.innerHTML = " ";
             }, 3000);
         };
 
@@ -65,8 +65,8 @@ function ContactForm() {
                         <input type="email" name="email" placeholder="Email" className="contact-inputs" required></input>
                         <textarea name="message" placeholder="Your Message" className="contact-inputs" required></textarea>
                         <div className="submit-section">
-                            {/* <button type="submit">Submit<img src={arrow} alt=""></img></button>
-                            <div ref={resultRef} id="result"></div> */}
+                            <div ref={resultRef} id="result">&nbsp;</div>
+                            <button type="submit">Send Mail<img src={arrow} alt=""></img></button>
                         </div>
                     </form>
                     <div className="contact-right">
