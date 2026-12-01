@@ -136,7 +136,7 @@
     --r: 12px;
     /* control the radius of the circles */
     padding: var(--r);
-    /* filter: grayscale(.4) drop-shadow(0 0 0.5px #0005) drop-shadow(0 0 0.5px #0005); */
+    filter: drop-shadow(0 0 0.5px #0005) drop-shadow(0 0 0.5px #0005);
     background:
         radial-gradient(50% 50%, #0000 65%, #861c20 67%) round var(--r) var(--r)/calc(2*var(--r)) calc(2*var(--r));
 }
@@ -204,7 +204,10 @@
     .contact-left,
     .contact-right {
         flex: 1;
-        padding: 10px;
+    }
+
+    .stamp-border {
+        display: none;
     }
 
     .contact-inputs {
@@ -212,7 +215,7 @@
     }
 
     .contact-liststyle {
-        margin-bottom: 15px;
+        width: 30vw;
     }
 }
 
@@ -225,7 +228,10 @@
     .contact-left,
     .contact-right {
         flex: 1;
-        padding: 10px;
+    }
+
+    .stamp-border {
+        display: none;
     }
 
     .contact-inputs {
@@ -233,6 +239,7 @@
     }
 
     .contact-liststyle {
-        margin-bottom: 15px;
+        width: 70vw;
+        max-width: 345px;
     }
 }
