@@ -4,6 +4,7 @@
     align-items: center;
     background-color: #a08ca0;
     padding: 15px;
+    margin: 0 20px 15px 20px;
 }
 
 .contact-content-container {
@@ -21,7 +22,7 @@
     gap: 25px;
     justify-content: space-between;
     width: 100%;
-    padding: 0 30px 30px 30px;
+    padding: 0 30px 25px 30px;
 }
 
 .contact-title {
@@ -85,7 +86,7 @@
 }
 
 #result {
-    color: #666;
+    color: #76282a;
 }
 
 .contact-left button {
@@ -94,7 +95,7 @@
     padding: 12px 20px;
     font-size: 16px;
     color: #fff;
-    gap: 10px;
+    gap: 8px;
     border: none;
     border-radius: 4px;
     background-color: #895B80;
