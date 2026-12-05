@@ -236,11 +236,11 @@
     }
 
     .contact-inputs {
-        width: 80vw;
+        width: 65vw;
     }
 
     .contact-liststyle {
-        width: 70vw;
+        width: 60vw;
         max-width: 345px;
     }
 }
