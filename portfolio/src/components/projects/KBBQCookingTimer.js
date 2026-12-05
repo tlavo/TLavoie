@@ -98,15 +98,16 @@ function KBBQCookingTimer() {
                 </p>
             </div>
 
-            <h2 className="space">Individual Contributions</h2>
+            <h2 className="space">Individual Contributions and Process</h2>
             <p className="project-descs padding">
                 <b>USER RESEARCH:</b> At the start of this project I brought up the idea to collect
                 user research with my team, since every person experiences eating with other people
-                in varying ways. In general, and especially for this project a rich system to me involves
-                something that has rich context, in this case user research! In doing so, we
-                ensured that many perspectives were considered. My teammate Batool and I took on
-                this task by asking family members, friends, etc. about potential ideas to improve their
-                eating experiences with others.
+                in varying ways. In general, and especially for this project, a rich system to me involves
+                something that has rich context - in this case user research! In completing this user
+                research, we ensured that many perspectives were considered toward our final system. My
+                teammate Batool and I took on this task by asking family members, friends, etc. about
+                potential ideas to improve their eating experiences with others, which made this project
+                even more personal and inspired for me.
             </p>
             <p className="project-descs padding">
                 Below are the user research responses I got from various users (including myself!):
@@ -126,7 +127,7 @@ function KBBQCookingTimer() {
                 pins have different capabilities/functionality (i.e. digital vs. analog pins).
                 Before any of the system's final code was written, Batool and I laid out the pin
                 assignments by referencing documentation and writing the code within a WOKWI simulation. With
-                any sort of hardware project (and even software), documentation is crucial! I think especially
+                any sort of hardware project (and of course software), documentation is crucial! I think especially
                 with the rise in the use of AI (generative specifically), which is inherently based on model
                 hallucination, it has become very important to me to read and understand documentation in
                 great detail (and just strive to read more in general &#x263A;).
@@ -151,7 +152,7 @@ function KBBQCookingTimer() {
                 my team! As a side note: In this project, as a team we really stived to keep documentation consistent (due to
                 some rushed documentation for our previous project - WeeModel), which I have grown to value
                 more and more throughout my Software Engineering degree. Documentation should not be an afterthought,
-                but rather a skill with consistency and practice!
+                but rather a skill with consistency and practice.
             </p>
             <p className="project-descs padding">
                 Below are images of both the initial WOKWI simulation and the <a
@@ -176,9 +177,10 @@ function KBBQCookingTimer() {
                 my first year of engineering and such, but this was a great refresher!
             </p>
             <p className="project-descs padding">
-                Below you can see the circuit diagram I created in draw.io (I created various custom components
-                myself in draw.io - the Arduino used for the system (Elegoo Uno R3), the analog joystick, the 16/2
-                LCD screen, and the RGB LEDs):
+                Below you can see the circuit diagram I created in draw.io - I've used draw.io in the past but
+                something new I did for this diagram was creating various custom components (the Arduino used
+                for the system (Elegoo Uno R3), the analog joystick, the 16/2 LCD screen, and the RGB LEDs),
+                which was quite rewarding to see all connected together in the final diagram:
             </p>
             <div className="center-container">
                 <img className="site-picture" src={circuitdiagram} alt="circuit diagram" />
@@ -193,8 +195,10 @@ function KBBQCookingTimer() {
                 <b>TABLE MODEL ASSISTANCE:</b> Titan took on the role of creating the majority of the table
                 model, while the rest of the team provided assistance in providing materials, making
                 smaller components, etc. My part in this assistance included providing cardstock to give the
-                model a polished look, helping map out where some components would be situated in the table,
-                and cutting holes for both the RGB LEDs and the analog joystick.
+                model a clean look, helping map out where some components would be situated in the table,
+                and cutting holes for both the RGB LEDs and the analog joystick. Our model ended up looking very
+                polished within the scope of the project, successfully realizing our collaborative efforts of
+                arts and crafts supplies we all had within our homes in combination with the electrical system!
             </p>
             <p className="project-descs padding">
                 Below is a close-up of the table model's top view:
@@ -213,8 +217,19 @@ function KBBQCookingTimer() {
                 convenient for the whole team to work on, but in order to have a final product, the
                 wiring had to be neat and correct—to be able to fit inside our table model, and in
                 order to function. Since I created the circuit diagram, I took on the role of
-                circuit wiring lead, collaborating (mainly) with my teammate Titan. My attention to
-                detail really carried me through this task, as well as throughout this project.
+                circuit wiring lead, collaborating (mainly) with my teammate Titan.
+            </p>
+            <p className="project-descs padding">
+                This process was not without struggles - I learned that diodes, specificaly the RGB LEDs
+                (Red Green Blue, Light Emitting Diodes) we were using can be either common cathodes or anodes,
+                meaning that all the negative terminals are tied to ground or that all the positive terminals
+                are connected to the voltage source, respectively. Since my group got some RGB LEDs from the
+                Engineering Makerspace, these happened to be the opposite of what we had in our Arduino kit,
+                so I had to change some wiring, and update the circuit diagram accordingly. Another aspect that
+                my group and I had trouble with was the 16/2 LCD screen - we thought it was faulty because it
+                appeared quite dim when we first wired everything, but in the end it was because the enable pin
+                on the screen was not connected to the power (again, I had to update the circuit diagram
+                accordingly).
             </p>
             <p className="project-descs padding">
                 Below is the system's circuit wiring inside the table model:
@@ -236,12 +251,7 @@ function KBBQCookingTimer() {
                 eating experience such as a utensil, cup, napkin, etc. The winner (the grill master who
                 got the highest rating) receives a special chef hat! Meeting requirements is one thing, but
                 with any project, I like to look ahead, consider broader possibilities, and practice my
-                creativity!
-            </p>
-
-            <h2 className="space">Problems and Thought Process</h2>
-            <p className="project-descs padding">
-                In progress...
+                creativity.
             </p>
         </div>
     );

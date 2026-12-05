@@ -103,7 +103,7 @@ function FamilyOfSlush() {
                 </div>
             </div>
 
-            <h2 className="space">Individual Contributions</h2>
+            <h2 className="space">Individual Contributions and Process</h2>
             <p className="project-descs padding">
                 <b>MY BUTTON:</b> The images below have my research/sketches that led up to my final design.
                 I first decided on the magenta colored (on the outer skin) version of a dragon fruit, as
@@ -256,11 +256,6 @@ function FamilyOfSlush() {
                 make it obvious that the button is selected. Also to do with the 10 usability heuristics (mentioned
                 in section "RECEIPT DRAWING/UI"), this fell in line with the heuristic of "Visibility
                 of System Status".
-            </p>
-
-            <h2 className="space">Problems and Thought Process</h2>
-            <p className="project-descs padding">
-                In progress...
             </p>
         </div >
     );

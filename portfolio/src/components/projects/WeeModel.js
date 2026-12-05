@@ -116,7 +116,7 @@ function WeeModel() {
                 </p>
             </div>
 
-            <h2 className="space">Individual Contributions</h2>
+            <h2 className="space">Individual Contributions and Process</h2>
             <p className="project-descs padding">
                 <b>USER STORIES:</b> To give a clear picture of what the application is used for by
                 different user groups I defined user stories for both the "Novice" and "Expert" users (as
@@ -124,8 +124,7 @@ function WeeModel() {
                 and "Game Master", respectively). These defined user stories are apart of a&nbsp;
                 <u>Defining Requirements</u> document created by my teammate Batool. I've created user stories
                 in the past and it always helps a project have a clear vision and end goal, which is very
-                important for the whole project lifecycle - this was the case here, where my value put on early
-                planning and attention to detail always pay off.
+                important for the whole project lifecycle - this was the case here.
             </p>
             <p className="project-descs padding">
                 Below are the defined user stories I wrote as well as assumptions associated with them
@@ -174,7 +173,7 @@ function WeeModel() {
                 the team and I did not have any major critiques, but designing early on and consistently is crucial -
                 my view on design is similar to my view on every skill which is continuous impovement (accepting that
                 there is always room to grow, and really internalizing feedback where it applies). This design is used
-                in multiple pages on he site, and was important to finalize early on.
+                in multiple pages on the site, and was important to finalize early on.
             </p>
             <p className="note-point project-descs padding">
                 <u>Note:</u> Earlier on into the project, we thought it would be good to keep the key binds near the
@@ -194,10 +193,10 @@ function WeeModel() {
             <p className="project-descs padding">
                 <b>HELP BUTTON DESIGNS:</b> I created various help button designs in Figma to explore what
                 would work best for our site. Throughout this course, I was introduced to many aspects and design
-                techniques, and one that will always stay with me is the idea of diverging and converging on ideas
-                designs, and at multiple scopes. This is why I played around with shape, colour, icon type, and orientation.
+                techniques, and one that will always stay with me is the idea of diverging and converging on ideas/designs,
+                and at multiple scopes. This is why I played around with shape, colour, icon type, and orientation.
                 Coming up with multiple different designs ensured that the final implementation was up to
-                standard in my view, but also my teams view - bringing multiple designs to the table is great, and
+                standard in my view, but also in my team's view - bringing multiple designs to the table is great, and
                 something I always strive for to avoid tunnel vision in my designs.
             </p>
             <div className="center-container">
@@ -238,7 +237,7 @@ function WeeModel() {
                 <b>APPRENTICE MAIN PUZZLE SCREEN DESIGNS/IMPLEMENTATION:</b> I designed the main look of the
                 apprentice puzzle screen. This is where the main functionality of the application exists. This
                 design (in Figma as usual) took approximately two versions of design where changes were made
-                to some labels, colours, buttons, etc. Bigger changes in any design can feel scary, but throughout
+                to some labels, colours, buttons, etc. Bigger change in any design can feel scary, but throughout
                 my Software Engineering degree I have really come to terms with the fact that, "The only constant in
                 Software is change." (Dr. Moussavi), and this very much is applicable to design (although this project was
                 also very software heavy). This screen was vital to design and complete (see the initial implementation of
@@ -263,7 +262,7 @@ function WeeModel() {
                 implementation was done by me, except for the mode indication at the top (by Zaki), and
                 the gyroscopic phone pop-up and button (by Batool). The 3D modeling functionality was also
                 not completed by me (by Zaki). This page is my favourite of this project as it fully realized the
-                functionality, but also was a combination of my group's  design:
+                functionality, but also was a combination of my group's design:
             </p>
             <p className="note-point project-descs padding">
                 <u>Note on info pop-up:</u> The final key bind mapping can be seen in the info pop-up on this
@@ -294,7 +293,7 @@ function WeeModel() {
                 of the level complete screen, while I completed the implementation based off of his design. I thought
                 this was a bit awkward at first since what if I got his design wrong? Made wrong assumptions? In the end
                 everything turned out great with open and constant communication - and often this separation of roles and
-                concerns is present in industry, so this was a nice workflow to be exposed to.
+                concerns is present in the industry, so this was a nice workflow to be exposed to.
             </p>
             <p className="project-descs padding">
                 Below is the final implementation of the apprentice level complete screen done by me:
@@ -357,11 +356,6 @@ function WeeModel() {
                     Image of my fake remote screen implementation
                 </h4>
             </div>
-
-            <h2 className="space">Problems and Thought Process</h2>
-            <p className="project-descs padding">
-                In progress...
-            </p>
         </div>
     );
 }
