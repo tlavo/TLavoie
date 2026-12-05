@@ -20,13 +20,12 @@ function About() {
         effective communication, cultural anthropology (specifically within
         the digital space), and psychology.
       </p>
-      <p className="padding">
+      <p className="more-padding">
         <b>Things I want to learn more about:</b> data science and machine learning
         (data visualization), mobile app development, augmented reality
         (AR) and virtual reality (VR), entrepreneurship, fashion styling.
       </p>
 
-      <h2 className="space">Contact Me</h2>
       <ContactForm />
     </div>
   );
