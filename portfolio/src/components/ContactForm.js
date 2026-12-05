@@ -43,7 +43,7 @@ function ContactForm() {
 
             form.reset();
             setTimeout(() => {
-                result.style.display = "none";
+                result.innerHTML = " ";
             }, 3000);
         };
 
@@ -56,31 +56,43 @@ function ContactForm() {
 
     return (
         <div className="contact-container">
-            <div className="contact-content">
-                <form ref={formRef} method="POST" action="" className="contact-left" id="form">
-                    <input type="hidden" name="access_key" value="97283245-1d2a-468c-8510-c1db528878b8"></input>
-                    <input type="text" name="name" placeholder="Name" className="contact-inputs" required></input>
-                    <input type="email" name="email" placeholder="Email" className="contact-inputs" required></input>
-                    <textarea name="message" placeholder="Your Message" className="contact-inputs" required></textarea>
-                    <div className="submit-section">
-                        <button type="submit">Submit<img src={arrow} alt=""></img></button>
-                        <div ref={resultRef} id="result"></div>
-                    </div>
-                </form>
-                <div className="contact-right">
-                    <div className="contact-liststyle">
-                        <p className='contact-list'>
-                            <img src={li} width="30" alt="linkedin icon" />
-                            &nbsp;<a href="https://www.linkedin.com/in/teresa-lavoie-0a1a44264/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                        </p>
-                        <p className='contact-list'>
-                            <img src={ig} width="30" alt="instagram icon" />
-                            &nbsp;<a href="https://www.instagram.com/teresalavoie11/" target="_blank" rel="noopener noreferrer">Instagram</a>
-                        </p>
-                        <p className='contact-list'>
-                            <img src={pi} width="30" alt="pinterest icon" />
-                            &nbsp;<a href="https://www.pinterest.ca/teresamarialavoie/" target="_blank" rel="noopener noreferrer">Pinterest</a>
-                        </p>
+            <div className="contact-content-container">
+                <div className="contact-content">
+                    <form ref={formRef} method="POST" action="" className="contact-left" id="form">
+                        <h2 className="contact-title">CONTACT ME</h2>
+                        <input type="hidden" name="access_key" value="97283245-1d2a-468c-8510-c1db528878b8"></input>
+                        <input type="text" name="name" placeholder="Name" className="contact-inputs" required></input>
+                        <input type="email" name="email" placeholder="Email" className="contact-inputs" required></input>
+                        <textarea name="message" placeholder="Your Message" className="contact-inputs" required></textarea>
+                        <div className="submit-section">
+                            <div ref={resultRef} id="result">&nbsp;</div>
+                            <button type="submit">Send Mail<img src={arrow} alt=""></img></button>
+                        </div>
+                    </form>
+                    <div className="contact-right">
+                        <div className="stamp-border">
+                            <div className="stamp"></div>
+                        </div>
+                        <div className="contact-liststyle">
+                            <p className='contact-list'>
+                                <a href="https://www.linkedin.com/in/teresa-lavoie-0a1a44264/" target="_blank" rel="noopener noreferrer">
+                                    <img src={li} width="30" alt="linkedin icon" />&emsp;
+                                    <p>LinkedIn</p>
+                                </a>
+                            </p>
+                            <p className='contact-list'>
+                                <a href="https://www.instagram.com/tlavo11/" target="_blank" rel="noopener noreferrer">
+                                    <img src={ig} width="30" alt="instagram icon" />&emsp;
+                                    <p>Instagram</p>
+                                </a>
+                            </p>
+                            <p className='contact-list'>
+                                <a href="https://pin.it/6ADwZ6pof" target="_blank" rel="noopener noreferrer">
+                                    <img src={pi} width="30" alt="pinterest icon" />&emsp;
+                                    <p>Pinterest</p>
+                                </a>
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
