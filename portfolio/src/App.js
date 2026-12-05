@@ -59,7 +59,7 @@ function App() {
       <article>
         <div className="comp">
           <div className="image-content">
-            <a href="https://tlavo.github.io/TLavoie">
+            <a href="https://tlavo.github.io/TLavoie/">
               <img className="pfp" src={PFP} alt="Teresa Lavoie Pfp" />
             </a>
             <h1 className="pfp-name">Teresa Lavoie</h1>
@@ -96,7 +96,7 @@ function App() {
       </article>
 
       <footer>
-        <a href="https://tlavo.github.io/TLavoie">
+        <a href="https://tlavo.github.io/TLavoie/">
           <img className="logo" src={LOGO} alt="Teresa Lavoie Pfp" />
         </a>
         © Teresa Lavoie {(new Date().getFullYear())}

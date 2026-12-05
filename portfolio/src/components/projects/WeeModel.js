@@ -68,8 +68,53 @@ function WeeModel() {
 
             <h2 className="space">Team Design and Ideations</h2>
             <p className="project-descs padding">
-                In progress...
+                When brainstorming ideas, we started with individual sketches to get a broad range of ideas out.
+                We used methodologies such as the “Random Word Generator” (explored during lectures). After this,
+                we brought all of our sketches together and attempted to hone in on something more specific. Our
+                first idea started with the concept of the beginner following the expert by tracing with their
+                mouse. We then branched out further to explore more embodied inputs and ended up liking gyroscopic
+                motion, as it mixed well with the concepts of 3D modeling. After more iteration, we came up with the
+                idea to have the expert (now titled “Game Master”) to teach the beginner (now titled “Apprentice”) in
+                a gamified setting. We discussed how it might be more helpful for a learner to be able to try things
+                out for themselves, rather than simply copying the expert; this led us to our idea of the Game Master
+                creating puzzles for the novice to complete (e.g. transforming a cube to make it fit into a
+                specific mold).
             </p>
+            <p className="project-descs">
+                We had 6 main ideations, with different focus for each:
+            </p>
+            <div className="project-descs-bullets">
+                <p>
+                    &#x274B; Initial Brainstorming/Ideation: Frame and Understand
+                </p>
+                <p>
+                    &#x274B; Focus on Novice Learning: Converging
+                </p>
+                <p>
+                    &#x274B; Random Input Ideation: Diverging
+                </p>
+                <div className="project-descs-bullets">
+                    <p>
+                        &#x274B; I mainly took on this ideation, which I enjoyed quite a bit from lecture!
+                        I used random words such as: comittee, trainer, civilization, flock, familiar, etc.
+                    </p>
+                </div>
+                <p>
+                    &#x274B; Gamification Ideation: Diverging
+                </p>
+                <div className="project-descs-bullets">
+                    <p>
+                        &#x274B; We ended up having a gamified design, but here we diverged with many ideas such
+                        as heavy use of audio, as well as eye tracking.
+                    </p>
+                </div>
+                <p>
+                    &#x274B; Main Idea Decided: Converging
+                </p>
+                <p>
+                    &#x274B; Main Idea - Specific Scopes: Diverging/Converging Further
+                </p>
+            </div>
 
             <h2 className="space">Individual Contributions</h2>
             <p className="project-descs padding">
@@ -77,7 +122,10 @@ function WeeModel() {
                 different user groups I defined user stories for both the "Novice" and "Expert" users (as
                 mentioned above, in the case of this application these users are called "Apprentice"
                 and "Game Master", respectively). These defined user stories are apart of a&nbsp;
-                <u>Defining Requirements</u> document created by my teammate Batool.
+                <u>Defining Requirements</u> document created by my teammate Batool. I've created user stories
+                in the past and it always helps a project have a clear vision and end goal, which is very
+                important for the whole project lifecycle - this was the case here, where my value put on early
+                planning and attention to detail always pay off.
             </p>
             <p className="project-descs padding">
                 Below are the defined user stories I wrote as well as assumptions associated with them
@@ -99,11 +147,14 @@ function WeeModel() {
                 version two as well as in implementation. Our initial inspiration was to make it look like
                 a TV or screen in general, and then this evolved into inspiration from Nintendo
                 "<a href="https://simple.wikipedia.org/wiki/Game_Boy_line" target="_blank"
-                    rel="noopener noreferrer">Game Boy</a>" screens.
+                    rel="noopener noreferrer">Game Boy</a>" screens. This aspect of collaborative design in this
+                project, and balancing of inspirations really made me reflect on what design inspiration should
+                look like - inspired, but not replicated to keep ideas fresh, while never forgetting the roots. I
+                believe we really achieved this with the project's design!
             </p>
             <p className="project-descs padding">
                 Below are me and Batool's ready-up screen Figma designs in the order of version one and two,
-                tively:
+                respectively:
             </p>
             <div className="two-pages-container center-container">
                 <img className="" src={readyupversion1} alt="ready-up version 1" />
@@ -120,8 +171,10 @@ function WeeModel() {
                 associated with it, I created a Figma design to make the mapping even clearer to the user.
                 I tried to emulate the look of a keyboard button in my design through css drop shadows,
                 which I think turned out exactly how I envisioned! This design only has one version since
-                the team and I did not have any major critiques. This design is used in multiple pages on
-                the site, and was important to finalize early on.
+                the team and I did not have any major critiques, but designing early on and consistently is crucial -
+                my view on design is similar to my view on every skill which is continuous impovement (accepting that
+                there is always room to grow, and really internalizing feedback where it applies). This design is used
+                in multiple pages on he site, and was important to finalize early on.
             </p>
             <p className="note-point project-descs padding">
                 <u>Note:</u> Earlier on into the project, we thought it would be good to keep the key binds near the
@@ -140,9 +193,12 @@ function WeeModel() {
 
             <p className="project-descs padding">
                 <b>HELP BUTTON DESIGNS:</b> I created various help button designs in Figma to explore what
-                would work best for our site. I played around with shape, colour, icon type, and orientation.
+                would work best for our site. Throughout this course, I was introduced to many aspects and design
+                techniques, and one that will always stay with me is the idea of diverging and converging on ideas
+                designs, and at multiple scopes. This is why I played around with shape, colour, icon type, and orientation.
                 Coming up with multiple different designs ensured that the final implementation was up to
-                standard and polished due to multiple factors considered.
+                standard in my view, but also my teams view - bringing multiple designs to the table is great, and
+                something I always strive for to avoid tunnel vision in my designs.
             </p>
             <div className="center-container">
                 <img className="help-button-designs-img" src={helpbuttondesigns} alt="help button designs" />
@@ -182,10 +238,12 @@ function WeeModel() {
                 <b>APPRENTICE MAIN PUZZLE SCREEN DESIGNS/IMPLEMENTATION:</b> I designed the main look of the
                 apprentice puzzle screen. This is where the main functionality of the application exists. This
                 design (in Figma as usual) took approximately two versions of design where changes were made
-                to some labels, colours, buttons, etc. This screen was vital to design and complete (see the
-                initial implementation of this page in "PAGE LAYOUTS/NAVIGATION IMPLEMENTATION" above), since
-                all other puzzle screens are based off of the look of this design (i.e. game master demo puzzle
-                screen).
+                to some labels, colours, buttons, etc. Bigger changes in any design can feel scary, but throughout
+                my Software Engineering degree I have really come to terms with the fact that, "The only constant in
+                Software is change." (Dr. Moussavi), and this very much is applicable to design (although this project was
+                also very software heavy). This screen was vital to design and complete (see the initial implementation of
+                this page in "PAGE LAYOUTS/NAVIGATION IMPLEMENTATION" above), since all other puzzle screens are based off
+                of the look of this design (i.e. game master demo puzzle screen).
             </p>
             <p className="project-descs padding">
                 Below are the Figma designs for the apprentice main puzzle screen in the order of version
@@ -204,7 +262,8 @@ function WeeModel() {
                 Below is the final implementation of the apprentice main puzzle screen where all
                 implementation was done by me, except for the mode indication at the top (by Zaki), and
                 the gyroscopic phone pop-up and button (by Batool). The 3D modeling functionality was also
-                not completed by me (by Zaki):
+                not completed by me (by Zaki). This page is my favourite of this project as it fully realized the
+                functionality, but also was a combination of my group's  design:
             </p>
             <p className="note-point project-descs padding">
                 <u>Note on info pop-up:</u> The final key bind mapping can be seen in the info pop-up on this
@@ -232,7 +291,10 @@ function WeeModel() {
 
             <p className="project-descs padding">
                 <b>APPRENTICE LEVEL COMPLETE SCREEN IMPLEMENTATION:</b> My teammate Titan designed the look
-                of the level complete screen, while I completed the implementation based off of his design.
+                of the level complete screen, while I completed the implementation based off of his design. I thought
+                this was a bit awkward at first since what if I got his design wrong? Made wrong assumptions? In the end
+                everything turned out great with open and constant communication - and often this separation of roles and
+                concerns is present in industry, so this was a nice workflow to be exposed to.
             </p>
             <p className="project-descs padding">
                 Below is the final implementation of the apprentice level complete screen done by me:
@@ -250,7 +312,12 @@ function WeeModel() {
                 <b>GAME MASTER DEMO SCREEN IMPLEMENTATION:</b> The game master demo screen was implemented by
                 me. This design was based off of my apprentice main puzzle screen design/implementation, with
                 a few extra components: (1) A title reading "Demo", and (2) a "record" button to simulate the
-                action of recording the game master's screen for the apprentice to reference later.
+                action of recording the game master's screen for the apprentice to reference later. As I remember
+                in my previous HCI course (<i>"HCI I"</i>) where there was a focus on user centered design, a part of
+                that was the 10 usability heuristics (Nielsen Norman Group). Making this screen very similar to the apprentice
+                main puzzle screen followed the heuristics of "Consistency and Standards" and "Recognition Rather than Recall".
+                Where applicable, I really try to emulate these heuristics, and for this project it was perfect given that it is
+                a teaching platform focused on making learning more approachable!
             </p>
             <p className="project-descs padding">
                 Below is the final implementation of the game master demo screen done by me:
@@ -270,7 +337,11 @@ function WeeModel() {
                 only works on Android devices (not Apple), and does not support all browsers). This
                 functionality should be tested on a phone, and can be found at this&nbsp;
                 <a href="https://zakisalam223.github.io/CPSC581Group6Project2/remote/remote.html"
-                    target="_blank" rel="noopener noreferrer">link</a>.
+                    target="_blank" rel="noopener noreferrer">link</a>. To make this page appear natural
+                and logical to the user I made the page look like a simple remote (only 2 large buttons, and no
+                other unnecessary elements)! I had never used this sort of <a href="https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API"
+                    target="_blank" rel="noopener noreferrer">vibration API</a> in a website, so this
+                was a great opportunity for me to try out this new (to me) technology.
             </p>
             <p className="project-descs padding">
                 Below is the fake remote screen to simulate embodied output done by me (the "&#x2716;"

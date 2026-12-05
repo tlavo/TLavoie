@@ -69,16 +69,44 @@ function KBBQCookingTimer() {
 
             <h2 className="space">Team Design and Ideations</h2>
             <p className="project-descs padding">
-                In progress...
+                For our design process, we started with some user research where various ideas and thoughts
+                came up which gave us multiple paths of ideation to explore. Afterwards we individually came
+                up with ideas in an attempt to get a wide variety of different perspectives. After our
+                initial user research and ideation, we came together and discussed these ideas within a few
+                different meetings. We discussed each of our ideas and attempted to narrow down our ideas
+                further by putting each of our ideas through different categories and rating them 1-10 to
+                see how they compared against each other. After this rating was complete, our other top ideas
+                were: a timer shocker/buzzer, and a conversation helper idea - memory game. After taking a team
+                vote, we ultimately decided on our Korean barbecue cooking timer idea as we felt it addressed
+                problems we commonly faced ourselves.
             </p>
+            <p className="project-descs">
+                We had 4 main ideations, with different focus for each:
+            </p>
+            <div className="project-descs-bullets">
+                <p>
+                    &#x274B; Initial Brainstorming/Ideation: Frame and Understand
+                </p>
+                <p>
+                    &#x274B; Focusing in on Requirements: Converging and Diverging
+                </p>
+                <p>
+                    &#x274B; Comparing Ideas Against Metrics: Diverging
+                </p>
+                <p>
+                    &#x274B; Honing Down K-BBQ Idea: Final Divergence
+                </p>
+            </div>
 
             <h2 className="space">Individual Contributions</h2>
             <p className="project-descs padding">
                 <b>USER RESEARCH:</b> At the start of this project I brought up the idea to collect
                 user research with my team, since every person experiences eating with other people
-                in varying ways. Collecting this user research ensured that many perspectives were
-                considered. My teammate Batool and I took on this task by asking family members, friends,
-                etc. about potential ideas to improve their eating experiences with others.
+                in varying ways. In general, and especially for this project a rich system to me involves
+                something that has rich context, in this case user research! In doing so, we
+                ensured that many perspectives were considered. My teammate Batool and I took on
+                this task by asking family members, friends, etc. about potential ideas to improve their
+                eating experiences with others.
             </p>
             <p className="project-descs padding">
                 Below are the user research responses I got from various users (including myself!):
@@ -97,7 +125,11 @@ function KBBQCookingTimer() {
                 correctly as early as possible since there is a limited amount of pins, and different
                 pins have different capabilities/functionality (i.e. digital vs. analog pins).
                 Before any of the system's final code was written, Batool and I laid out the pin
-                assignments by referencing documentation and writing the code within a WOKWI simulation.
+                assignments by referencing documentation and writing the code within a WOKWI simulation. With
+                any sort of hardware project (and even software), documentation is crucial! I think especially
+                with the rise in the use of AI (generative specifically), which is inherently based on model
+                hallucination, it has become very important to me to read and understand documentation in
+                great detail (and just strive to read more in general &#x263A;).
             </p>
             <p className="project-descs padding">
                 Below is the final code for the Arduino pin assignments:
@@ -115,7 +147,11 @@ function KBBQCookingTimer() {
             <p className="project-descs padding">
                 <b>WOKWI SIMULATION:</b> I set up the components and initial circuit design in the WOKWI
                 simulation after the initial pin assignments were complete. This was later updated and
-                added to by many of my team members, but the initial set up was vital!
+                added to by many of my team members, but the initial set up was vital for quick reference by
+                my team! As a side note: In this project, as a team we really stived to keep documentation consistent (due to
+                some rushed documentation for our previous project - WeeModel), which I have grown to value
+                more and more throughout my Software Engineering degree. Documentation should not be an afterthought,
+                but rather a skill with consistency and practice!
             </p>
             <p className="project-descs padding">
                 Below are images of both the initial WOKWI simulation and the <a
@@ -136,11 +172,12 @@ function KBBQCookingTimer() {
                 <b>CIRCUIT DIAGRAM/SCHEMATIC:</b> Since the Arduino kit provided for this project
                 had to be returned at the end of the project life-cycle, in order for the project to
                 potentially be replicated, a circuit diagram/schematic (created by me) and a complete parts
-                list (created by Zaki) were documented.
+                list (created by Zaki) were documented. I have created some circuit diagrams in the past in
+                my first year of engineering and such, but this was a great refresher!
             </p>
             <p className="project-descs padding">
                 Below you can see the circuit diagram I created in draw.io (I created various custom components
-                in draw.io - the Arduino used for the system (Elegoo Uno R3), the analog joystick, the 16/2
+                myself in draw.io - the Arduino used for the system (Elegoo Uno R3), the analog joystick, the 16/2
                 LCD screen, and the RGB LEDs):
             </p>
             <div className="center-container">
@@ -176,7 +213,8 @@ function KBBQCookingTimer() {
                 convenient for the whole team to work on, but in order to have a final product, the
                 wiring had to be neat and correct—to be able to fit inside our table model, and in
                 order to function. Since I created the circuit diagram, I took on the role of
-                circuit wiring lead, collaborating (mainly) with my teammate Titan.
+                circuit wiring lead, collaborating (mainly) with my teammate Titan. My attention to
+                detail really carried me through this task, as well as throughout this project.
             </p>
             <p className="project-descs padding">
                 Below is the system's circuit wiring inside the table model:
@@ -196,7 +234,9 @@ function KBBQCookingTimer() {
                 Master" is done cooking, the users can rate their cooking and experience through a
                 separate app, a tablet that is passed around, or something augmented directly within the
                 eating experience such as a utensil, cup, napkin, etc. The winner (the grill master who
-                got the highest rating) receives a special chef hat!
+                got the highest rating) receives a special chef hat! Meeting requirements is one thing, but
+                with any project, I like to look ahead, consider broader possibilities, and practice my
+                creativity!
             </p>
 
             <h2 className="space">Problems and Thought Process</h2>

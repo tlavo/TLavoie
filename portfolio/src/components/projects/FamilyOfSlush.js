@@ -62,8 +62,46 @@ function FamilyOfSlush() {
 
             <h2 className="space">Team Design and Ideations</h2>
             <p className="project-descs padding">
-                In progress...
+                To arrive at our final design, we first started with our initial brainstorming and ideation
+                session. We came up with a few different designs, for example, a more abstract button
+                layout (focusing on the functionality of the buttons), and then moved on to more thematic
+                approaches (e.g., a tree/fruit themed layout). Our initial idea of fruits being the main
+                focus of our website came from the initial idea of the concept of our website as a “family
+                tree”. A tree could show our connections, and logically, our buttons would each be some
+                type of fruit that represents us. From there, we took a <a href="https://girlstyle.com/sg/article/152340/fruitcard-odyssey-personality-test"
+                    target="_blank" rel="noopener noreferrer">fruit personality test</a> that we
+                found online. Through iteration of ideas, this eventually led us to the idea of creating
+                a slushy machine, with each group member’s personality being attributed to a specific fruit
+                flavour. The slushy idea seemed more developed to match the requirements of the project.
             </p>
+            <p className="project-descs padding">
+                After our broader ideation phase, we decided to fine-tune our slushy concept. We went
+                through several iterations of how the buttons would be laid out (along with where the
+                cup would be), how we would reset the slushy flavours in the cup, and how we would have
+                the flavours output from the machine. We started with pencil and paper sketches, created
+                a prototype as a proof of concept, then finally moved on to more sophisticated Figma
+                depictions before committing to code.
+            </p>
+            <p className="project-descs">
+                We had 3 main ideations, with different focus for each:
+            </p>
+            <div className="project-descs-bullets">
+                <p>
+                    &#x274B; Ideation One: Frame and Understand
+                </p>
+                <p>
+                    &#x274B; Ideation Two: Diverge and Converge
+                </p>
+                <p>
+                    &#x274B; Ideation Three: Converge
+                </p>
+                <div className="project-descs-bullets">
+                    <p>
+                        &#x274B; Here we did individual ideations! For me, most of this can be found below
+                        in "MY BUTTON" section of "Individual Contributions".
+                    </p>
+                </div>
+            </div>
 
             <h2 className="space">Individual Contributions</h2>
             <p className="project-descs padding">
@@ -126,7 +164,8 @@ function FamilyOfSlush() {
                 </p>
             </div>
             <p className="project-descs padding">
-                Below are the 3 frames of my button designs (designed in Photopea).
+                Below are the 3 frames of my button designs (designed in Photopea which was a new technical
+                experience for me &#x263A;).
                 The first frame is the default frame when you have not interacted with my button at all,
                 which signifies my introverted self that is a bit nervous upon first interaction. The second
                 frame is the frame that happens after the user hovers over my button, to signify that I am
@@ -151,7 +190,8 @@ function FamilyOfSlush() {
                 development with my team members, as well as to emphasize code organization. I added some
                 general logic and functionality of the site (such as clicking the 4 main buttons, and pulling
                 the lever). I also added some finished image elements such as the slushy cup, and the
-                slushy receipt.
+                slushy receipt. Early structure/foundation and attention to detail is something I always strive for,
+                so I was happy to take on this task!
             </p>
             <p className="project-descs padding">
                 Below is how the page layout looked after my initial implementation and structuring:
@@ -170,6 +210,9 @@ function FamilyOfSlush() {
                 the user is expected to have a receipt, which was decided on in ideation with my team members.
                 I took on this design task, and followed the decided upon drawn style of website components.
                 I ended up drawing the receipt in Microsoft Paint, while referencing the look of receipts online.
+                As I remember in my previous HCI course (<i>"HCI I"</i>) where there was a focus on user centered design,
+                a part of that was the 10 usability heuristics (Nielsen Norman Group). Making this screen very similar
+                to how a real receipt looks followed the heuristic of "Match Between the System and the Real World".
             </p>
             <p className="project-descs padding">
                 After I finished drawing and designing the receipt, I also inputted this into the website (HTML,
@@ -210,7 +253,9 @@ function FamilyOfSlush() {
                 <b>BUTTON SELECTION BORDER:</b> Late into the project, I realized that it is not always obvious
                 that a user has a certain button selected (based on the specific button's animations, design,
                 etc.), so I added a slight selection border arounded the button that is currently selected to
-                make it obvious that the button is selected.
+                make it obvious that the button is selected. Also to do with the 10 usability heuristics (mentioned
+                in section "RECEIPT DRAWING/UI"), this fell in line with the heuristic of "Visibility
+                of System Status".
             </p>
 
             <h2 className="space">Problems and Thought Process</h2>
