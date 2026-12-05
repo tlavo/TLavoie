@@ -93,6 +93,14 @@ function KBBQCookingTimer() {
                 <p>
                     &#x274B; Comparing Ideas Against Metrics: Diverging
                 </p>
+                <div className="project-descs-bullets">
+                    <p>
+                        &#x274B; In lecture we learned about the concept of comparing ideas/designs
+                        agaist metrics, baselines, etc. I ended defining all of the metrics we used: personal,
+                        convenience, usefulness, and feasibility. It was cool to see this concept in
+                        practice, and to help us diverge and converge with our design.
+                    </p>
+                </div>
                 <p>
                     &#x274B; Honing Down K-BBQ Idea: Final Divergence
                 </p>

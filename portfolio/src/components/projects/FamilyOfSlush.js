@@ -98,7 +98,7 @@ function FamilyOfSlush() {
                 <div className="project-descs-bullets">
                     <p>
                         &#x274B; Here we did individual ideations! For me, most of this can be found below
-                        in "MY BUTTON" section of "Individual Contributions".
+                        in "MY BUTTON" section of "Individual Contributions and Process".
                     </p>
                 </div>
             </div>

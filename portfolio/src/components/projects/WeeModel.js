@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import './projects.css';
-import weemodel from '../../media/weemodel.png';
+import weemodel from '../../media/weemodel-loading.png';
 import userstories from '../../media/userstories.png';
 import readyupversion1 from '../../media/ReadyUpVersion1.png';
 import readyupversion2 from '../../media/ReadyUpVersion2.png';
@@ -32,7 +32,7 @@ function WeeModel() {
                 <img className="site-picture" src={weemodel} alt="WeeModel" />
             </div>
             <h4 style={{ textAlign: 'center' }}>
-                Image of "WeeModel" initial page — ready-up page
+                Image of "WeeModel" initial page — ready-up page loading
             </h4>
 
             <h2 className="space">Project Purpose and Goal</h2>
@@ -121,10 +121,14 @@ function WeeModel() {
                 <b>USER STORIES:</b> To give a clear picture of what the application is used for by
                 different user groups I defined user stories for both the "Novice" and "Expert" users (as
                 mentioned above, in the case of this application these users are called "Apprentice"
-                and "Game Master", respectively). These defined user stories are apart of a&nbsp;
+                and "Game Master", respectively). I liked to think of the application as similar to
+                driving lessons, where essentially the novice is in control during the puzzle (i.e.
+                driving the car), but the expert is always present to guide you (i.e. have their own
+                controls and breaks). Having this analogy really helped me stay clear in the project's
+                vision when defining the user stories - they are apart of a&nbsp;
                 <u>Defining Requirements</u> document created by my teammate Batool. I've created user stories
                 in the past and it always helps a project have a clear vision and end goal, which is very
-                important for the whole project lifecycle - this was the case here.
+                important for the whole project lifecycle - this was definitely the case here.
             </p>
             <p className="project-descs padding">
                 Below are the defined user stories I wrote as well as assumptions associated with them
