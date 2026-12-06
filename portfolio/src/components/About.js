@@ -34,6 +34,28 @@ function About() {
             </p>
             <div className="about-bullets padding">
                 <p>
+                    &#x2605; Constant work in progress: a finished product is arbitrary, while design is alive and
+                    ever-changing.
+                </p>
+                <div className="about-bullets">
+                    <p>
+                        &#x2606; e.g. I've been slowly adding to this site since 2023 (it started out
+                        as a class assignment with plain html and css, but since then I converted it
+                        to React - when I was applying for internships in 2024).
+                    </p>
+                    <div className="about-bullets">
+                        <p>
+                            &#x2726; As such, you will see text on this site such as "In progress...",
+                            while in reality every page should say this!
+                        </p>
+                    </div>
+                    <p>
+                        &#x2606; This concept very much applies to Software - a quote from one of my
+                        professors that will always stay with me is "The only constant in
+                        Software is change" (Dr. Moussavi).
+                    </p>
+                </div>
+                <p>
                     &#x2605; Inherently accessible: purposeful design with accessibility in mind helps
                     everyone.
                 </p>
@@ -55,9 +77,6 @@ function About() {
                         blues, and this world needs more color.
                     </p>
                 </div>
-                <p>
-                    &#x2605; In progress...
-                </p>
             </div>
             <p className="more-padding">
                 <b>Things I want to learn more about:</b> data science and machine learning
