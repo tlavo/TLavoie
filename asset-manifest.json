@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/TLavoie/static/css/main.7c31e497.css",
-    "main.js": "/TLavoie/static/js/main.10255cf8.js",
+    "main.css": "/TLavoie/static/css/main.e729c176.css",
+    "main.js": "/TLavoie/static/js/main.6d855626.js",
     "static/js/453.4f7c516a.chunk.js": "/TLavoie/static/js/453.4f7c516a.chunk.js",
     "static/media/circuitwiring.png": "/TLavoie/static/media/circuitwiring.912d407325d2d09b4ab0.png",
     "static/media/familyofslush.png": "/TLavoie/static/media/familyofslush.baaa75a38627450bcf74.png",
@@ -32,7 +32,6 @@
     "static/media/casset_data.png": "/TLavoie/static/media/casset_data.da78032498f7d5a439e3.png",
     "static/media/buttonresearch2.jpg": "/TLavoie/static/media/buttonresearch2.344dab045f0dfe7add33.jpg",
     "static/media/FakeRemote.png": "/TLavoie/static/media/FakeRemote.97d8e83120d6e10ee8a2.png",
-    "static/media/wordle.png": "/TLavoie/static/media/wordle.f94aa58c351d19894eff.png",
     "static/media/wokwisimfinal.png": "/TLavoie/static/media/wokwisimfinal.de5f009808336e2dd1be.png",
     "static/media/casset_arch.png": "/TLavoie/static/media/casset_arch.8f2c29c552542402792d.png",
     "static/media/wokwisiminit.png": "/TLavoie/static/media/wokwisiminit.308a2da42a4abecf4f31.png",
@@ -41,6 +40,7 @@
     "static/media/receiptsite.png": "/TLavoie/static/media/receiptsite.cbce1f9b7c9e1c165b40.png",
     "static/media/ReadyUpVersion2.png": "/TLavoie/static/media/ReadyUpVersion2.802e436ffe06a39ec485.png",
     "static/media/userresearch.png": "/TLavoie/static/media/userresearch.e5ea83a6c38804e097b5.png",
+    "static/media/wordle-light-close.png": "/TLavoie/static/media/wordle-light-close.5ffff15556718f3a8bb6.png",
     "static/media/error3.png": "/TLavoie/static/media/error3.e93373a7e7da380a9272.png",
     "static/media/error1.png": "/TLavoie/static/media/error1.bca5d741720393416994.png",
     "static/media/error2.png": "/TLavoie/static/media/error2.4b7f91104f4c496c4e83.png",
@@ -57,12 +57,12 @@
     "static/media/pinterest.png": "/TLavoie/static/media/pinterest.e3477e0cc09aa7e75b79.png",
     "static/media/linkedin.png": "/TLavoie/static/media/linkedin.b91ba40cda084d040b10.png",
     "index.html": "/TLavoie/index.html",
-    "main.7c31e497.css.map": "/TLavoie/static/css/main.7c31e497.css.map",
-    "main.10255cf8.js.map": "/TLavoie/static/js/main.10255cf8.js.map",
+    "main.e729c176.css.map": "/TLavoie/static/css/main.e729c176.css.map",
+    "main.6d855626.js.map": "/TLavoie/static/js/main.6d855626.js.map",
     "453.4f7c516a.chunk.js.map": "/TLavoie/static/js/453.4f7c516a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.7c31e497.css",
-    "static/js/main.10255cf8.js"
+    "static/css/main.e729c176.css",
+    "static/js/main.6d855626.js"
   ]
 }
