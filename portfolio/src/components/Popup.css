@@ -1,4 +1,4 @@
-/* Popup.css */
+/* FILE: Popup.css */
 
 .popup-overlay {
     position: fixed;
@@ -37,4 +37,3 @@
 .popup-button:hover {
     background-color: #4e9eac;
 }
-  

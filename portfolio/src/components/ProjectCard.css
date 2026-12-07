@@ -1,0 +1,131 @@
+/* FILE: ProjectCard.css */
+
+/* MAIN CONTENT */
+.project-card-stitch-border {
+    padding: 15px;
+    border-radius: 15px;
+    background-color: #b7cfd3;
+
+    /* for lace border: https://solaria.neocities.org/guides/borderimage/ */
+    background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='17' ry='17' stroke='white' stroke-width='25' stroke-dasharray='2%2c 15' stroke-dashoffset='0' stroke-linecap='butt'/%3e%3c/svg%3e");
+}
+
+.project-card {
+    padding: 8px;
+    background-color: #b7cfd3;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    background-color: #a0c3c9;
+
+    .project-image {
+        filter: grayscale(0);
+    }
+}
+
+.project-title {
+    font-family: "Modern Antiqua", serif;
+    font-weight: 600;
+    font-size: larger;
+    color: #000;
+    margin: 8px 10px;
+    position: relative;
+    text-align: center;
+}
+
+.project-patch-button {
+    /* strips default border, background, padding, and font styles */
+    all: unset;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    max-width: fit-content;
+}
+
+/* focus indicator for keyboard users (clicking tab) */
+.project-patch-button:focus-visible {
+    outline: 2px solid #005fcc;
+    outline-offset: 2px;
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    height: 235px;
+    object-fit: fill;
+    box-sizing: border-box;
+    transition: filter 0.5s ease;
+
+    /* for lace border: https://solaria.neocities.org/guides/borderimage/ */
+    border: 25px solid transparent;
+    border-image: url('../media/whitelacelarge.png') 23 round;
+
+    /* Adding a filter to make all pictures a bit grayer */
+    filter: grayscale(75%);
+
+    /* TODO: maybe use for dark mode */
+    /* Adding a filter to make all pictures appear similarly */
+    /* filter: contrast(200%) invert(100%) sepia(100%) brightness(70%); */
+}
+
+/* BOTTOM CONTENT */
+
+/* Buttons */
+.project-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.project-button {
+    transition: 0.3s ease;
+    width: 60px;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #756f75;
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.project-button:last-child {
+    margin-right: 0;
+}
+
+.project-button:hover {
+    background-color: #946098;
+}
+
+.project-more-button {
+    /* makes more button stick to right side */
+    margin-left: auto;
+
+    display: flex;
+    transition: 0.3s ease;
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #90534f;
+    color: white;
+    border: none;
+    padding: 5px 8px 6px 9px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.project-more-button:hover {
+    background-color: #783e3a;
+    border-radius: 25px;
+}
+
+.more {
+    margin-top: 1.6px;
+}
+
+/* Description */
+.project-description {
+    font-size: medium;
+    margin: 5px 10px 6px 10px;
+}

@@ -2,11 +2,13 @@
 .back-button {
     transition: 0.3s ease;
     background-color: #90534f;
+    color: white;
     width: 60px;
     margin: 20px 0 0 0;
     padding: 8px 16px;
     border: none;
     border-radius: 5px;
+    cursor: pointer;
 }
 
 .back-button:hover {
