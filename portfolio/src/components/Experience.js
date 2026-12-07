@@ -5,7 +5,7 @@ import KBBQCookingTimer from '../media/kbbqcookingtimer.png';
 import CasSet from '../media/casset.png';
 import TheLastShow from '../media/thelastshow.png';
 import Lotion from '../media/lotion.png';
-import Wordle from '../media/wordle.png';
+import Wordle from '../media/wordle-light-close.png';
 import AirlineFlight from '../media/airlineflight.png';
 import DataStructsAlgos from '../media/datastructsalgos.png';
 import WildlifeRescue from '../media/wildliferescue.png';
