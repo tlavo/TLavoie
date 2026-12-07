@@ -1,24 +1,43 @@
 /* FILE: ProjectCard.css */
 
 /* MAIN CONTENT */
+.project-card-outer-border {
+    display: flex;
+    padding: 4px;
+    border-radius: 15px;
+    background-color: #b7cfd3;
+}
+
 .project-card-stitch-border {
-    padding: 15px;
+    padding: 10px;
     border-radius: 15px;
     background-color: #b7cfd3;
 
-    /* for lace border: https://solaria.neocities.org/guides/borderimage/ */
-    background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='17' ry='17' stroke='white' stroke-width='25' stroke-dasharray='2%2c 15' stroke-dashoffset='0' stroke-linecap='butt'/%3e%3c/svg%3e");
+    /* for stitch border: https://kovart.github.io/dashed-border-generator/ */
+    background-image: url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' rx='15' ry='15' stroke='white' stroke-width='5' stroke-dasharray='12%2c 9' stroke-dashoffset='0' stroke-linecap='round'/%3e%3c/svg%3e");
 }
 
 .project-card {
-    padding: 8px;
+    padding: 0 0 10px 0;
     background-color: #b7cfd3;
     position: relative;
     transition: transform 0.3s ease;
 }
 
-.project-card:hover {
+.project-card-outer-border:hover {
     background-color: #a0c3c9;
+
+    .project-card-stitch-border {
+        background-color: #a0c3c9;
+    }
+
+    .project-card {
+        background-color: #a0c3c9;
+    }
+
+    .project-title {
+        color: #08323a;
+    }
 
     .project-image {
         filter: grayscale(0);
@@ -27,9 +46,9 @@
 
 .project-title {
     font-family: "Modern Antiqua", serif;
-    font-weight: 600;
+    font-weight: 800;
     font-size: larger;
-    color: #000;
+    color: #134852;
     margin: 8px 10px;
     position: relative;
     text-align: center;
@@ -62,8 +81,8 @@
     border: 25px solid transparent;
     border-image: url('../media/whitelacelarge.png') 23 round;
 
-    /* Adding a filter to make all pictures a bit grayer */
-    filter: grayscale(75%);
+    /* Adding a filter to make all pictures appear similarly: a bit grayer */
+    filter: grayscale(80%);
 
     /* TODO: maybe use for dark mode */
     /* Adding a filter to make all pictures appear similarly */
@@ -73,17 +92,26 @@
 /* BOTTOM CONTENT */
 
 /* Buttons */
+.project-all-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+
 .project-buttons {
     display: flex;
-    justify-content: space-between;
 }
 
 .project-button {
+    font-family: "Modern Antiqua", serif;
+    font-weight: 600;
     transition: 0.3s ease;
-    width: 60px;
+    width: 65px;
     padding: 8px 16px;
     border: none;
-    border-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border-top-left-radius: 5px;
     cursor: pointer;
     background-color: #756f75;
     color: white;
@@ -100,24 +128,21 @@
 }
 
 .project-more-button {
-    /* makes more button stick to right side */
-    margin-left: auto;
-
     display: flex;
+    font-family: "Modern Antiqua", serif;
+    font-weight: 600;
     transition: 0.3s ease;
-    font-size: 12px;
-    font-weight: 500;
-    background-color: #90534f;
-    color: white;
+    padding: 6px 8px 6px 9px;
     border: none;
-    padding: 5px 8px 6px 9px;
+    border-bottom-left-radius: 5px;
+    border-top-right-radius: 5px;
     cursor: pointer;
-    border-radius: 5px;
+    background-color: #2d4f56;
+    color: white;
 }
 
 .project-more-button:hover {
-    background-color: #783e3a;
-    border-radius: 25px;
+    background-color: #08323a;
 }
 
 .more {

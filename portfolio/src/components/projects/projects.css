@@ -1,9 +1,11 @@
 /* COMMON PROJECT PAGE CLASSES */
 .back-button {
+    font-family: "Modern Antiqua", serif;
+    font-weight: 600;
     transition: 0.3s ease;
-    background-color: #90534f;
+    background-color: #2d4f56;
     color: white;
-    width: 60px;
+    width: 70px;
     margin: 20px 0 0 0;
     padding: 8px 16px;
     border: none;
@@ -12,7 +14,7 @@
 }
 
 .back-button:hover {
-    background-color: #783e3a;
+    background-color: #08323a;
 }
 
 .center-container {
