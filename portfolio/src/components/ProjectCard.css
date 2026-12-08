@@ -46,12 +46,16 @@
 
 .project-title {
     font-family: "Modern Antiqua", serif;
-    font-weight: 800;
+    font-weight: 500;
     font-size: larger;
     color: #134852;
     margin: 8px 10px;
     position: relative;
     text-align: center;
+
+    /* for solid font border: https://www.geeksforgeeks.org/css/css-font-border/ */
+    -webkit-text-stroke: 0.8px #08323a;
+    paint-order: stroke fill;
 }
 
 .project-patch-button {
