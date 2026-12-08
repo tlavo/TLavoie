@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/TLavoie/static/css/main.b7efa026.css",
-    "main.js": "/TLavoie/static/js/main.420e3a84.js",
+    "main.css": "/TLavoie/static/css/main.295fcd18.css",
+    "main.js": "/TLavoie/static/js/main.13c32611.js",
     "static/js/453.4f7c516a.chunk.js": "/TLavoie/static/js/453.4f7c516a.chunk.js",
     "static/media/circuitwiring.png": "/TLavoie/static/media/circuitwiring.912d407325d2d09b4ab0.png",
     "static/media/familyofslush.png": "/TLavoie/static/media/familyofslush.baaa75a38627450bcf74.png",
@@ -57,12 +57,12 @@
     "static/media/pinterest.png": "/TLavoie/static/media/pinterest.e3477e0cc09aa7e75b79.png",
     "static/media/linkedin.png": "/TLavoie/static/media/linkedin.b91ba40cda084d040b10.png",
     "index.html": "/TLavoie/index.html",
-    "main.b7efa026.css.map": "/TLavoie/static/css/main.b7efa026.css.map",
-    "main.420e3a84.js.map": "/TLavoie/static/js/main.420e3a84.js.map",
+    "main.295fcd18.css.map": "/TLavoie/static/css/main.295fcd18.css.map",
+    "main.13c32611.js.map": "/TLavoie/static/js/main.13c32611.js.map",
     "453.4f7c516a.chunk.js.map": "/TLavoie/static/js/453.4f7c516a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b7efa026.css",
-    "static/js/main.420e3a84.js"
+    "static/css/main.295fcd18.css",
+    "static/js/main.13c32611.js"
   ]
 }
