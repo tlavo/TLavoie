@@ -2,15 +2,20 @@
 
 /* MAIN CONTENT */
 .project-card-outer-border {
+    /* To anchor the absolute popup to this box */
+    position: relative;
+    /* To keep the overlay inside any rounded corners */
+    /* - I got rid of them, but if I ever change later */
+    overflow: hidden;
+
     display: flex;
     padding: 4px;
-    border-radius: 15px;
     background-color: #b7cfd3;
 }
 
 .project-card-stitch-border {
     padding: 10px;
-    border-radius: 15px;
+    border-radius: 12px;
     background-color: #b7cfd3;
 
     /* for stitch border: https://kovart.github.io/dashed-border-generator/ */
@@ -95,12 +100,18 @@
 
 /* BOTTOM CONTENT */
 
+/* Description */
+.project-description {
+    font-size: medium;
+    margin: 4px 6px 6px 8px;
+}
+
 /* Buttons */
 .project-all-buttons {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    padding: 0 8px;
+    padding: 0 6px;
 }
 
 .project-buttons {
@@ -117,7 +128,7 @@
     border-bottom-right-radius: 5px;
     border-top-left-radius: 5px;
     cursor: pointer;
-    background-color: #756f75;
+    background-color: #656065;
     color: white;
     text-decoration: none;
     margin-right: 10px;
@@ -151,10 +162,4 @@
 
 .more {
     margin-top: 1.6px;
-}
-
-/* Description */
-.project-description {
-    font-size: medium;
-    margin: 5px 10px 6px 10px;
 }

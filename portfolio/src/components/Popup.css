@@ -1,7 +1,9 @@
 /* FILE: Popup.css */
 
 .popup-overlay {
-    position: fixed;
+    /* To cover only the nearest relative parent */
+    position: absolute;
+
     top: 0;
     left: 0;
     right: 0;
@@ -10,7 +12,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    z-index: 1000;
+    z-index: 2;
 }
 
 .popup-content {
@@ -23,8 +25,10 @@
 }
 
 .popup-button {
+    font-family: "Modern Antiqua", serif;
+    font-weight: 600;
     transition: 0.3s ease;
-    padding: 10px 20px;
+    padding: 8px 16px;
     margin-top: 10px;
     border: none;
     border-radius: 5px;
@@ -35,5 +39,5 @@
 }
 
 .popup-button:hover {
-    background-color: #4e9eac;
+    background-color: #861c20;
 }

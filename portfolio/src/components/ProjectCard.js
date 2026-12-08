@@ -32,9 +32,9 @@ function ProjectCard({ image, title, description, website, github, hasMessage = 
   };
 
   return (
-    <div className="project-card-outer-border">
+    <div className="project-card-outer-border" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
       <div className="project-card-stitch-border">
-        <div className="project-card" onMouseEnter={handleMouseEnter} onMouseLeave={handleMouseLeave}>
+        <div className="project-card">
           <h3 className="project-title">{title.toUpperCase()}</h3>
           <button
             className="project-patch-button"
@@ -59,15 +59,15 @@ function ProjectCard({ image, title, description, website, github, hasMessage = 
               </a>
             </div>
           </div>
-          {showPopup && (
-            <Popup
-              message={message}
-              onClose={() => setShowPopup(false)}
-              isVisible={isHovered}
-            />
-          )}
         </div>
       </div>
+      {showPopup && (
+        <Popup
+          message={message}
+          onClose={() => setShowPopup(false)}
+          isVisible={isHovered}
+        />
+      )}
     </div>
   );
 }
