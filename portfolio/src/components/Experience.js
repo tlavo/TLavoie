@@ -50,6 +50,63 @@ function Experience() {
       </div>
 
       <h2 className="space">Human Computer Interaction Projects</h2>
+      <p className="padding">
+        Approaching the end of my undergraduate degree, I have begun to consider myself
+        a HCI designer (this semester I completed an upper level course for HCI: <i>"HCI II"</i>).
+        As the current state of humans' relationship with computers/technology is becoming increasingly
+        complex and constant, I want to strive for a world that changes the bridges of this
+        relationship to be harmonious with nature, accessible for all, and rich in beautiful
+        design. Please explore my HCI projects below!
+      </p>
+      <p className="">
+        <b>Design philosophies:</b>
+      </p>
+      <div className="about-bullets padding">
+        <p>
+          &#x2605; Constant work in progress: a finished product is arbitrary, while design is alive and
+          ever-changing.
+        </p>
+        <div className="about-bullets">
+          <p>
+            &#x2606; e.g. I've been slowly adding to this site since 2023 (it started out
+            as a class assignment with plain html and css, but since then I converted it
+            to React - when I was applying for internships in 2024).
+          </p>
+          <div className="about-bullets">
+            <p>
+              &#x2726; As such, you will see text on this site such as "In progress...",
+              while in reality every page should say this!
+            </p>
+          </div>
+          <p>
+            &#x2606; This concept very much applies to Software too - a quote from one of my
+            professors that will always stay with me is "The only constant in
+            Software is change" (Dr. Moussavi).
+          </p>
+        </div>
+        <p>
+          &#x2605; Inherently accessible: purposeful design with accessibility in mind helps
+          everyone.
+        </p>
+        <div className="about-bullets">
+          <p>
+            &#x2606; e.g. Curb cuts and other such ramps were first created for better
+            wheelchair access, but have since helped people pushing strollers, carrying
+            luggage, riding bikes, etc. (see <a href="https://en.wikipedia.org/wiki/Curb_cut_effect"
+              target="_blank" rel="noopener noreferrer">curb cut effect</a>).
+          </p>
+        </div>
+        <p>
+          &#x2605; Professional can be colorful: color should never be shyed away from on account
+          of being professional.
+        </p>
+        <div className="about-bullets">
+          <p>
+            &#x2606; i.e. Design in a professional setting does not only mean greys and dull
+            blues, and this world needs more color.
+          </p>
+        </div>
+      </div>
       <div className="projects-grid">
         <ProjectCard
           image={FamilyOfSlush}
