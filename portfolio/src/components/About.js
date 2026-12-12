@@ -19,7 +19,7 @@ function About() {
             </p>
             <p className="padding">
                 <b>A current project:</b> I am in a mentoring program this year called "<a href="https://embeddedinembedded.com/"
-                    target="_blank" rel="noopener noreferrer"><i>Embedded in Embedded</i></a>" (EIE) where
+                    target="_blank" rel="noopener noreferrer"><i>Embedded in Embedded</i></a>" (EiE) where
                 I will finish developing an embedded project of my choice by the end of the spring!
             </p>
             <p className="more-padding">
@@ -28,7 +28,9 @@ function About() {
                 augmented reality (AR) and virtual reality (VR), entrepreneurship, fashion styling...
             </p>
 
-            <ContactForm />
+            <div className="contact-form-container">
+                <ContactForm />
+            </div>
         </div>
     );
 }

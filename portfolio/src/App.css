@@ -132,6 +132,11 @@ button {
     padding-left: 20px;
 }
 
+.contact-form-container {
+    display: flex;
+    justify-content: center;
+}
+
 /* NAVIGATION */
 .navbar {
     background: #4e9eac;

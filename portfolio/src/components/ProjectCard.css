@@ -144,6 +144,9 @@
 
 .project-more-button {
     display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
     font-family: "Modern Antiqua", serif;
     font-weight: 600;
     transition: 0.3s ease;
@@ -161,5 +164,6 @@
 }
 
 .more {
-    margin-top: 1.6px;
+    width: 14px;
+    height: 14px;
 }

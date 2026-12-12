@@ -45,7 +45,7 @@ function ProjectCard({ image, title, description, website, github, hasMessage = 
           <p className="project-description">{description}</p>
           <div className="project-all-buttons">
             <button className="project-more-button" onClick={handleMoreClick}>
-              <img className="more" src={more} width="14" height="14" alt="more icon" />
+              <img className="more" src={more} alt="more icon" />
               &nbsp;read more
             </button>
             <div className="project-buttons">

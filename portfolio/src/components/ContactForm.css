@@ -1,5 +1,7 @@
 .contact-container {
     display: flex;
+    flex: 1;
+    max-width: 860px;
     flex-direction: column;
     align-items: center;
     background-color: #a08ca0;
@@ -145,7 +147,7 @@
     padding: var(--r);
     filter: drop-shadow(0 0 0.5px #0005) drop-shadow(0 0 0.5px #0005);
     background:
-        radial-gradient(50% 50%, #0000 65%, #861c20 67%) round var(--r) var(--r)/calc(2*var(--r)) calc(2*var(--r));
+        radial-gradient(50% 50% at center, #0000 65%, #861c20 67%) round var(--r) var(--r)/calc(2*var(--r)) calc(2*var(--r));
 }
 
 .stamp {
