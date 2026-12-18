@@ -20,7 +20,7 @@ function WeeModel() {
 
     return (
         <div className="comp_item main-content scrollable" id="Description">
-            <button className="back-button" onClick={() => navigate('/experience')}>Back</button>
+            <button className="back-button" onClick={() => navigate('/projects')}>Back</button>
             <h1 className="space">WeeModel</h1>
             <p className="padding">WeeModel is an expertise sharing platform created by my <i>"HCI II"</i> group
                 to bring the proof of concept of a 3D modeling software plug-in with gyroscopic

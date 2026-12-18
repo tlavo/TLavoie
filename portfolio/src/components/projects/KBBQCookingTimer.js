@@ -15,7 +15,7 @@ function KBBQCookingTimer() {
 
     return (
         <div className="comp_item main-content scrollable" id="Description">
-            <button className="back-button" onClick={() => navigate('/experience')}>Back</button>
+            <button className="back-button" onClick={() => navigate('/projects')}>Back</button>
             <h1 className="space">K-BBQ Cooking Timer</h1>
             <p className="padding">K-BBQ Cooking Timer is a hardware system created by my <i>"HCI II"</i> group
                 to explore the experience of people eating together through augmenting an everyday object

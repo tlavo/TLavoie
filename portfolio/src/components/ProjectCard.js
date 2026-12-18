@@ -19,7 +19,7 @@ function ProjectCard({ image, title, description, website, github, hasMessage = 
 
   const handleMoreClick = () => {
     const projectName = title.replace(/[\s/]+/g, '-');
-    navigate(`/experience/${projectName}`);
+    navigate(`/projects/${projectName}`);
   };
 
   const handleMouseEnter = () => {

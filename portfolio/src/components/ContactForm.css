@@ -49,6 +49,7 @@
     flex-direction: column;
     align-items: start;
     gap: 20px;
+    padding-right: 5px;
 }
 
 .contact-inputs {
@@ -60,7 +61,6 @@
     font-weight: 500;
     color: #620053;
     background-color: #faf7fa;
-    border-radius: 50px;
     transition: border 0.3s ease;
     border: 2.7px solid #faf7fa;
 }
@@ -126,11 +126,17 @@
     }
 }
 
+.contact-middle-line {
+    margin-top: 30px;
+    border-right: #861c20 solid 2.5px;
+}
+
 .contact-right {
     display: flex;
     flex: 1;
     flex-direction: column;
     justify-content: space-between;
+    margin-left: 8px;
 }
 
 .stamp-border {
@@ -138,7 +144,7 @@
     margin-left: auto;
 
     margin-top: 20px;
-    width: 100px;
+    width: 101.5px;
     height: 120px;
 
     /* for stamp border: https://css-tip.com/postage-stamp/ */
@@ -153,7 +159,22 @@
 .stamp {
     width: 100%;
     height: 100%;
+    color: #895B80;
     background-color: #fde3e7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: "Modern Antiqua", serif;
+    font-size: 18px;
+    font-weight: 300;
+    font-style: normal;
+    text-align: center;
+    line-height: 25px;
+
+    /* for solid font border: https://www.geeksforgeeks.org/css/css-font-border/ */
+    -webkit-text-stroke: 0.75px #7D4271;
+    paint-order: stroke fill;
 }
 
 .contact-liststyle {

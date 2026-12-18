@@ -6,7 +6,7 @@ import gh from './media/github.png';
 import About from './components/About';
 import Skills from './components/Skills';
 import Education from './components/Education';
-import Experience from './components/Experience';
+import Projects from './components/Projects';
 import Interests from './components/Interests';
 import FamilyOfSlush from './components/projects/FamilyOfSlush';
 import WeeModel from './components/projects/WeeModel';
@@ -32,8 +32,8 @@ function App() {
                                 </NavLink>
                             </li>
                             <li>
-                                <NavLink to="/experience" className={({ isActive }) => (isActive ? 'active' : '')}>
-                                    Experience
+                                <NavLink to="/projects" className={({ isActive }) => (isActive ? 'active' : '')}>
+                                    Projects
                                 </NavLink>
                             </li>
                             <li>
@@ -75,17 +75,17 @@ function App() {
                     <Routes>
                         <Route path="/" element={<About />} />
                         <Route path="/education" element={<Education />} />
-                        <Route path="/experience" element={<Experience />} />
-                        <Route path="/experience/Family-of-Slush" element={<FamilyOfSlush />} />
-                        <Route path="/experience/WeeModel" element={<WeeModel />} />
-                        <Route path="/experience/K-BBQ-Cooking-Timer" element={<KBBQCookingTimer />} />
-                        <Route path="/experience/CasSet" element={<CasSet />} />
-                        <Route path="/experience/The-Last-Show" element={<TheLastShow />} />
-                        <Route path="/experience/Lotion" element={<Lotion />} />
-                        <Route path="/experience/My-Wordle" element={<MyWordle />} />
-                        <Route path="/experience/Airline-Flight-Reservation" element={<AirlineFlightReservation />} />
-                        <Route path="/experience/Data-Structs-Algos-Library" element={<DataStructsAlgosLibrary />} />
-                        <Route path="/experience/Wildlife-Rescue-Scheduler" element={<WildlifeRescueScheduler />} />
+                        <Route path="/projects" element={<Projects />} />
+                        <Route path="/projects/Family-of-Slush" element={<FamilyOfSlush />} />
+                        <Route path="/projects/WeeModel" element={<WeeModel />} />
+                        <Route path="/projects/K-BBQ-Cooking-Timer" element={<KBBQCookingTimer />} />
+                        <Route path="/projects/CasSet" element={<CasSet />} />
+                        <Route path="/projects/The-Last-Show" element={<TheLastShow />} />
+                        <Route path="/projects/Lotion" element={<Lotion />} />
+                        <Route path="/projects/My-Wordle" element={<MyWordle />} />
+                        <Route path="/projects/Airline-Flight-Reservation" element={<AirlineFlightReservation />} />
+                        <Route path="/projects/Data-Structs-Algos-Library" element={<DataStructsAlgosLibrary />} />
+                        <Route path="/projects/Wildlife-Rescue-Scheduler" element={<WildlifeRescueScheduler />} />
                         <Route path="/skills" element={<Skills />} />
                         <Route path="/interests" element={<Interests />} />
 

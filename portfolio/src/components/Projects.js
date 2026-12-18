@@ -10,11 +10,11 @@ import AirlineFlight from '../media/airlineflight.png';
 import DataStructsAlgos from '../media/datastructsalgos.png';
 import WildlifeRescue from '../media/wildliferescue.png';
 
-function Experience() {
+function Projects() {
   return (
     <div className="comp_item main-content scrollable" id="Description">
-      <h1 className="space">Experience</h1>
-      <div className="e-list">
+      <h1 className="space">Projects</h1>
+      {/* <div className="e-list">
         <div className="e-item">
           <div className="e-details">
             <strong>Software Developer - Part-Time</strong><br />
@@ -47,9 +47,9 @@ function Experience() {
             Calgary, Canada
           </div>
         </div>
-      </div>
+      </div> */}
 
-      <h2 className="space">Human Computer Interaction Projects</h2>
+      <h2 className="padding">Human Computer Interaction Projects</h2>
       <div className="hci-text">
         <p className="padding">
           Approaching the end of my undergraduate degree, I have begun to consider myself
@@ -215,4 +215,4 @@ function Experience() {
   );
 }
 
-export default Experience;
+export default Projects;

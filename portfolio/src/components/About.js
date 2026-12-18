@@ -5,8 +5,8 @@ function About() {
         <div className="comp_item main-content scrollable" id="Description">
             <h1 className="space">Hi, I'm Teresa.</h1>
             <p className="padding">
-                I can almost officially call myself a <i>Software Engineer</i>! I'm currently
-                completing my final semester of studies at the University of Calgary,
+                I can now officially call myself a <i>Software Engineer</i>! I recently
+                completed my final semester of studies at the University of Calgary,
                 after my year long internship with Mobiltex. I also consider myself an artist (e.g.
                 pianist) and a creative in many regards, such as in web design, bug pinning,
                 fashion styling, pottery painting, etc.

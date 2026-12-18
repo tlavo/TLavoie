@@ -69,9 +69,10 @@ function ContactForm() {
                             <button type="submit">Send Mail<img src={arrow} alt=""></img></button>
                         </div>
                     </form>
+                    <div className="contact-middle-line"></div>
                     <div className="contact-right">
                         <div className="stamp-border">
-                            <div className="stamp"></div>
+                            <div className="stamp">place stamp here</div>
                         </div>
                         <div className="contact-liststyle">
                             <p className='contact-list'>
